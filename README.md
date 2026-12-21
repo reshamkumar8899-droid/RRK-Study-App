@@ -13,7 +13,7 @@ no ads, no Telegram spam. Install the APK and start learning.
 
 - **No activation key** — open the app and go straight to batches and lectures
 - **No ads or trackers** — clean, distraction-free experience
-- **No Telegram redirect** — the Telegram button is disabled
+- **GitHub link built in** — the old Telegram button now links to this repo for updates
 - **Dark mode** — easy on the eyes for late-night study sessions
 - **All PW courses** — IIT-JEE, NEET, UPSC, SSC, Govt Exams and more
 - **PW Khazana** — free lectures and resources
@@ -30,9 +30,10 @@ no ads, no Telegram spam. Install the APK and start learning.
 
 ## Screenshots
 
-| Home | Courses |
-|:---:|:---:|
-| ![Home](screenshots/home.png) | Batches, subjects, lectures — all accessible |
+| Home Screen |
+|:---:|
+| ![Home](screenshots/home.png) |
+| RRK Study header, PW Courses, PW Khazana, GitHub link — all accessible with no key |
 
 ## What's inside
 
@@ -42,7 +43,7 @@ no ads, no Telegram spam. Install the APK and start learning.
 | Content | Video lectures, notes, practice papers |
 | Access | No key, no login, no activation required |
 | Ads | None |
-| Telegram | Disabled — tapping it does nothing |
+| GitHub card | "Visit on GitHub" links to this repo for updates |
 | Dark mode | Yes, default |
 | Min Android | 7.0 (API 24) |
 
