@@ -1,0 +1,63 @@
+# RRK Study
+
+Free, ad-free study app for Android. Watch PW video lectures, read notes and practice — no activation key,
+no ads, no Telegram spam. Install the APK and start learning.
+
+<p align="center">
+  <img src="screenshots/icon.png" alt="RRK Study icon" width="128">
+</p>
+
+<p align="center">
+  <img src="screenshots/home.png" alt="Home screen" width="300">
+</p>
+
+- **No activation key** — open the app and go straight to batches and lectures
+- **No ads or trackers** — clean, distraction-free experience
+- **No Telegram redirect** — the Telegram button is disabled
+- **Dark mode** — easy on the eyes for late-night study sessions
+- **All PW courses** — IIT-JEE, NEET, UPSC, SSC, Govt Exams and more
+- **PW Khazana** — free lectures and resources
+
+## Install
+
+1. Download **[RRK study.apk](RRK%20study.apk)** from this repo
+2. Transfer it to your Android phone
+3. Open the APK and tap **Install** (enable "Install from unknown sources" if prompted)
+4. Open **RRK Study** and start learning
+
+> **Note:** Uninstall any previous version of Sigma Study before installing. The signing key is
+> different, so Android won't let you install over it.
+
+## Screenshots
+
+| Home | Courses |
+|:---:|:---:|
+| ![Home](screenshots/home.png) | Batches, subjects, lectures — all accessible |
+
+## What's inside
+
+| Feature | Details |
+|---|---|
+| Courses | PW Courses, PW Khazana, all exam categories |
+| Content | Video lectures, notes, practice papers |
+| Access | No key, no login, no activation required |
+| Ads | None |
+| Telegram | Disabled — tapping it does nothing |
+| Dark mode | Yes, default |
+| Min Android | 7.0 (API 24) |
+
+## Good to know
+
+| Question | Answer |
+|---|---|
+| Is it free? | Yes, completely free. |
+| Does it need internet? | Yes, for streaming lectures. |
+| Will it ask for a key? | No. The activation system is bypassed. |
+| Can I update it? | Check this repo for new versions. |
+| The app crashes on a specific batch? | Open an issue with the batch name. |
+
+## Disclaimer
+
+This is a modified version of an existing app, provided for educational purposes only.
+All content belongs to its original creators. Support the original creators by purchasing
+their courses if you find the content valuable.
