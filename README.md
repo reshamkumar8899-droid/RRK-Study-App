@@ -1,7 +1,6 @@
 # RRK Study
 
-Free, ad-free study app for Android. Watch PW video lectures, read notes and practice — no activation key,
-no ads, no Telegram spam. Install the APK and start learning.
+Free, ad-free study app for **Android** and **Windows**. Watch PW video lectures, read notes and practice — no activation key, no ads, no Telegram spam. Install and start learning.
 
 <p align="center">
   <img src="screenshots/icon.png" alt="RRK Study icon" width="128">
@@ -18,15 +17,29 @@ no ads, no Telegram spam. Install the APK and start learning.
 - **All PW courses** — IIT-JEE, NEET, UPSC, SSC, Govt Exams and more
 - **PW Khazana** — free lectures and resources
 
-## Install
+## Download
 
-1. Download **[RRK study.apk](RRK%20study.apk)** from this repo
+| Platform | Download | Size |
+|---|---|---|
+| Android | [RRK study.apk](RRK%20study.apk) | ~42 MB |
+| Windows | [RRK Study.exe](https://github.com/reshamkumar8899-droid/RRK-Study-App/releases/latest/download/RRK.Study.exe) | ~106 MB |
+
+## Install — Android
+
+1. Download **RRK study.apk** from above
 2. Transfer it to your Android phone
 3. Open the APK and tap **Install** (enable "Install from unknown sources" if prompted)
 4. Open **RRK Study** and start learning
 
 > **Note:** Uninstall any previous version of Sigma Study before installing. The signing key is
 > different, so Android won't let you install over it.
+
+## Install — Windows
+
+1. Download **RRK Study.exe** from above
+2. Double-click to run — no install needed, it's a portable app
+3. If Windows SmartScreen warns you, click **More info → Run anyway**
+4. Browse exams, pick a batch, and study
 
 ## Screenshots
 
@@ -46,6 +59,7 @@ no ads, no Telegram spam. Install the APK and start learning.
 | GitHub card | "Visit on GitHub" links to this repo for updates |
 | Dark mode | Yes, default |
 | Min Android | 7.0 (API 24) |
+| Windows | Portable .exe, no install needed |
 
 ## Good to know
 
