@@ -62,3 +62,7 @@ no ads, no Telegram spam. Install the APK and start learning.
 This is a modified version of an existing app, provided for educational purposes only.
 All content belongs to its original creators. Support the original creators by purchasing
 their courses if you find the content valuable.
+
+---
+
+Made with ❤️ by [Larpbase](https://github.com/reshamkumar8899-droid)
