@@ -63,6 +63,8 @@ This is a modified version of an existing app, provided for educational purposes
 All content belongs to its original creators. Support the original creators by purchasing
 their courses if you find the content valuable.
 
+EDUCATION SHOULD BE FREE FOR EVERYONE
+
 ---
 
 Made with ❤️ by [Larpbase](https://github.com/reshamkumar8899-droid)
