@@ -83,4 +83,4 @@ EDUCATION SHOULD BE FREE FOR EVERYONE
 
 ---
 
-Made with ❤️ by [Larpbase](https://github.com/reshamkumar8899-droid)
+Made with ❤️ by [Resham](https://github.com/reshamkumar8899-droid)
