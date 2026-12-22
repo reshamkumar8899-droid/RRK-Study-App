@@ -13,9 +13,11 @@ Free, ad-free study app for **Android** and **Windows**. Watch PW video lectures
 - **No activation key** — open the app and go straight to batches and lectures
 - **No ads or trackers** — clean, distraction-free experience
 - **GitHub link built in** — the old Telegram button now links to this repo for updates
-- **Dark mode** — easy on the eyes for late-night study sessions
+- **Light & Dark mode** — toggle between themes, preference saved between sessions
+- **Back button navigation** — easily go back through pages
 - **All PW courses** — IIT-JEE, NEET, UPSC, SSC, Govt Exams and more
-- **PW Khazana** — free lectures and resources
+- **Global search** — find any batch across all exam categories (NIMCET, GATE, etc.)
+- **Desktop app** — full course browser for Windows with sidebar navigation
 
 ## Download
 
@@ -43,10 +45,10 @@ Free, ad-free study app for **Android** and **Windows**. Watch PW video lectures
 
 ## Screenshots
 
-| Home Screen |
-|:---:|
-| ![Home](screenshots/home.png) |
-| RRK Study header, PW Courses, PW Khazana, GitHub link — all accessible with no key |
+| Android — Home | Desktop — Home (Light Mode) |
+|:---:|:---:|
+| ![Android Home](screenshots/home.png) | ![Desktop Home](screenshots/home_light.jpg) |
+| No activation, direct access | Full course browser with sidebar navigation |
 
 ## What's inside
 
@@ -57,7 +59,7 @@ Free, ad-free study app for **Android** and **Windows**. Watch PW video lectures
 | Access | No key, no login, no activation required |
 | Ads | None |
 | GitHub card | "Visit on GitHub" links to this repo for updates |
-| Dark mode | Yes, default |
+| Theme | Light & Dark mode toggle |
 | Min Android | 7.0 (API 24) |
 | Windows | Portable .exe, no install needed |
 
